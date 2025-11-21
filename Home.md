@@ -1,0 +1,3 @@
+Bem-vindo à Wiki oficial do projeto **Loja-de-Sapatos**, uma aplicação desenvolvida em Python (modo consola) com suporte de **base de dados SQLite**.
+
+Este trabalho foi realizado no âmbito da unidade curricular **Ambientes de Desenvolvimento Colaborativo**, tendo como objetivo a criação de um sistema funcional capaz de gerir produtos, categorias, carrinho de compras e encomendas, tanto do ponto de vista do **Cliente** como do **Administrador**.
