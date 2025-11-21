@@ -8,7 +8,6 @@ Notificações de novos pedidos (Admin)
 Histórico de alterações aos produtos
 Base de dados SQLite gerida com scripts SQL
 
-Este projeto implementa operações CRUD, conforme exigido no enunciado do TP2 :contentReference[oaicite:2]{index=2}.
 
 ---
 
@@ -17,7 +16,6 @@ Criar uma aplicação modular em Python
 Utilizar uma base de dados SQLite estruturada
 Documentar o código fonte
 Utilizar Git com ramos, merges e commits frequentes
-Criar uma Wiki conforme o guia da UC :contentReference[oaicite:3]{index=3}
 
 ---
 
